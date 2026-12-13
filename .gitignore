@@ -1,0 +1,26 @@
+# Arduino / compiler build output
+build/
+*.o
+*.elf
+*.bin
+*.hex
+*.map
+.cache/
+compile_commands.json
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# Editors
+.vscode/
+*.swp
+
+# Generated image and video data (recreate it with the converter script)
+frames.cpp
+preview.png
+preview.gif
