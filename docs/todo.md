@@ -4,6 +4,9 @@
     + [ ] Set up I2C theory document, read through the standard and try to get what is going on without claude
 - Apparently liquidcrystal I^2C does exactly what I want already, but I want to implement everything myself, this is a _coding adventure_ after all
 - Error handling through error codes(and trying(probably failing) to learn NASA-standard code writing)
+- General embedded systems engineering things, such as:
+    1. Error handling is essential and try-catch doesn't work(generally isn't good practice either)
+    2. Avoid allocation to the heap at all costs, so don't use strings(const char* is preferred since it points to alreaady allocated chars)
 
 ##### Initial Todo
 - [ ] Set up bitbashing alorithm, basic initialisation and setup of screen
